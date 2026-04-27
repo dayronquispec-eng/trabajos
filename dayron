@@ -1,0 +1,31 @@
+using UnityEngine;
+
+public class ejercicio1 : MonoBehaviour
+{
+    public string estado;
+    public int vida;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        if (vida <= 0)
+        {
+            estado = "muerto";
+        }
+        else if(vida < 30) 
+       {
+            estado = "Herido";
+        }
+        else 
+        {
+            estado = "saludable"; 
+        }
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
