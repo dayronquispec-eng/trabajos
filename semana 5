@@ -1,0 +1,264 @@
+using UnityEngine;
+
+public class ejercicio2 : MonoBehaviour
+{
+    public string rango;
+    public int puntaje;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+     
+        if (puntaje < 100)
+        {
+            rango = "Novato";
+        }
+        else if (puntaje < 300)
+        {
+            rango = "Intermedio";
+        }
+        else if (puntaje < 600)
+        {
+            rango = "Avanzado";
+        }
+        else if (puntaje >=600)
+        {
+            rango = "Elite";
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+using UnityEngine;
+
+public class ejercicio3 : MonoBehaviour
+{
+    public int nivel = 10;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        if (nivel >= 10)
+        {
+            Debug.Log("Acceso permitido");
+        }
+        else
+        {
+            Debug.Log("Acceso denegado. Necesitas seguir entrenando");
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+using UnityEngine;
+
+public class ejercicio4 : MonoBehaviour
+{
+    public float velocidad = 6.5f;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        if (velocidad == 0)
+        {
+            Debug.Log("Detenido");
+        }
+        else if (velocidad < 3)
+        {
+            Debug.Log("Caminando");
+        }
+        else if (velocidad < 7)
+        {
+            Debug.Log("Corriendo");
+        }
+        else
+        {
+            Debug.Log("Sprint");
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+using UnityEngine;
+
+public class ejercicio5 : MonoBehaviour
+{
+    public int temperatura = 15;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        if (temperatura <= 0)
+        {
+            Debug.Log("Nieve");
+        }
+        else if (temperatura <= 10)
+        {
+            Debug.Log("Lluvia");
+        }
+        else if (temperatura <= 20)
+        {
+            Debug.Log("Nublado");
+        }
+        else
+        {
+            Debug.Log("Soleado");
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+using UnityEngine;
+
+public class ejercicio6 : MonoBehaviour
+{
+    public bool tieneArma = true;
+    public bool tieneMunicion = true;
+    public bool noAturdido = true;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        if (tieneArma && tieneMunicion && noAturdido)
+        {
+            Debug.Log("Puede atacar");
+        }
+        else
+        {
+            Debug.Log("No puede atacar");
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+using UnityEngine;
+
+public class ejercicio7 : MonoBehaviour
+{
+    public bool tienePocion = false;
+    public bool zonaSegura = true;
+    public bool estaMuerto = false;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        if ((tienePocion || zonaSegura) && !estaMuerto)
+        {
+            Debug.Log("Curación disponible");
+        }
+        else
+        {
+            Debug.Log("No se puede curar");
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+using UnityEngine;
+
+public class ejercicio8 : MonoBehaviour
+{
+    public bool llaveDorada = false;
+    public int nivelJugador = 20;
+    public bool enCombate = false;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        if ((llaveDorada || nivelJugador > 15) && !enCombate)
+        {
+            Debug.Log("Cofre abierto");
+        }
+        else
+        {
+            Debug.Log("No se puede abrir el cofre");
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+using UnityEngine;
+
+public class ejercicio9 : MonoBehaviour
+{
+    public int mana = 60;
+    public int stamina = 30;
+    public bool enemigoCerca = true;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        if (mana > 50 && stamina > 20 && enemigoCerca)
+        {
+            Debug.Log("Habilidad activada");
+        }
+        else
+        {
+            Debug.Log("No se puede activar");
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+using UnityEngine;
+
+public class ejercicio10 : MonoBehaviour
+{
+    public bool veJugador = true;
+    public bool estaCerca = false;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        if (veJugador && estaCerca)
+        {
+            Debug.Log("Atacar");
+        }
+        else if (veJugador && !estaCerca)
+        {
+            Debug.Log("Perseguir");
+        }
+        else
+        {
+            Debug.Log("Patrullar");
+        }
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
